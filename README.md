@@ -33,7 +33,7 @@
   <a href="https://hamadsedrati.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/-Portfolio-2b2b2b?style=flat&logo=googlechrome&logoColor=white" height="25" alt="portfolio logo"  />
   </a>
-  <a href="https://www.linkedin.com/in/hamad-sedrati-48436b371/" target="_blank">
+  <a href="https://www.linkedin.com/in/hamad-sedrati/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=flat" height="25" alt="linkedin logo"  />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hamadsedrati@gmail.com" target="_blank">
@@ -46,14 +46,6 @@
 <br>
 <div align="center">
     <img src="https://github-readme-quotes-bay.vercel.app/quote?&theme=darcula&type=horizontal&quotesUrl=https://raw.githubusercontent.com/hamadsedrati/hamadsedrati/refs/heads/main/quote.json">
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=hamadsedrati&theme=dark&hide_border=true&include_all_commits=false&count_private=true" /> <br><br>
-  <img src="https://streak-stats.demolab.com/?user=hamadsedrati&theme=dark&hide_border=true"/> <br><br>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=hamadsedrati&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" height="150" alt="languages graph" /><br><br>
 </div>
 
 ###
